@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "OpenCV2",
-            url: "https://github.com/yeatse/opencv-spm/releases/download/4.13.0/opencv2.xcframework.zip",
-            checksum: "41fc3bf0f2af1660e24694a3e05d5c56e5869a133cea7084a7e262d54dd5b675"
+            url: "https://github.com/MuniekMg/OpenCV_SPM/releases/download/opencv_4_13_framework/opencv2.xcframework.zip",
+            checksum: "2a42eb61f51f59db68e149c404476db67cb1ad15d6280bcec9dd068c8cf965d3"
         ),
         .target(
             name: "OpenCV_SPM",
